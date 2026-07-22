@@ -1,0 +1,2 @@
+If you declare a variable inside a method (like your main method) and try to print it without assigning a value, 
+the  code will fail to compile

@@ -1,0 +1,21 @@
+ what is the differencw between declaring and initialising variable
+
+
+Declaring tells the computer that a variable exists, gives it a name, and specifies what type of data it will hold.
+ No memory value is set yet.
+
+
+Initialising is the act of giving that variable its very first value.
+
+
+	examples in java 
+
+
+	int surname : this is declaring 
+
+
+	surname = yakubu;
+
+	
+
+	

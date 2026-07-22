@@ -1,0 +1,3 @@
+the first error here is the code is not sequencially it would not compile because 
+the print format come before the statement it was suppose to display and secondly
+why it would not compile is the fact that the double quote in the print format is not present
