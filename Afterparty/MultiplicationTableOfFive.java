@@ -2,7 +2,7 @@
 	public class MultiplicationTableOfFive {
 	public static void main(String [] args){
 
-	Scanner input = new Scanner(System.in);
+	//Scanner input = new Scanner(System.in);
 
 	int number = 5;
 	
